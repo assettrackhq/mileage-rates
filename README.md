@@ -259,7 +259,7 @@ No. The rates ship inside the package; nothing is fetched at run time. Update th
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 [MileTrack](https://miletrack.app/). Use the rates and the code in any project, commercial included; keep the copyright notice.
 
 ---
 
