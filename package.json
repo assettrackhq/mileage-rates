@@ -1,0 +1,54 @@
+{
+  "name": "mileage-rates",
+  "version": "0.1.0",
+  "description": "Official mileage allowance rates for 24 countries with their effective dates: IRS, HMRC (45p and 55p), ATO, CRA, the German Kilometerpauschale, the French barème kilométrique and more. Rate lookup by date and a calculator for bands and annual caps. Zero dependencies.",
+  "license": "MIT",
+  "author": "Asset Track <info@theassettrack.com> (https://theassettrack.com/)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "mileage rate",
+    "irs mileage rate",
+    "hmrc mileage rate",
+    "amap",
+    "mileage allowance",
+    "kilometerpauschale",
+    "bareme kilometrique",
+    "ato cents per kilometre",
+    "cra automobile allowance",
+    "reimbursement",
+    "tax",
+    "mileage"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/assettrackhq/mileage-rates.git"
+  },
+  "homepage": "https://miletrack.app/",
+  "bugs": {
+    "url": "https://github.com/assettrackhq/mileage-rates/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
