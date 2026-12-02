@@ -4,7 +4,7 @@
 
 Official mileage allowance rates for 24 countries, dated and sourced, with a calculator that handles rate changes mid-year, distance bands and annual caps. TypeScript, no dependencies, runs in Node.js and the browser.
 
-> **From the team behind [MileTrack](https://miletrack.app/)**, a mileage tracker for iPhone that logs trips automatically and turns them into IRS, HMRC and ATO-ready reports. These are the rates the app uses. If you want the tracking and the reports without writing code, [get MileTrack at miletrack.app](https://miletrack.app/) or on the [App Store](https://apps.apple.com/app/miletrack-mileage-tracker/id6760934395).
+> **From the team behind [MileTrack](https://miletrack.app/)**, a mileage tracker for iPhone that logs trips automatically and exports tax-ready PDF, CSV and XLSX reports. These are the rates the app uses. If you want the tracking and the reports without writing code, [get MileTrack at miletrack.app](https://miletrack.app/) or on the [App Store](https://apps.apple.com/app/miletrack-mileage-tracker/id6760934395).
 
 ```js
 import { calculate } from 'mileage-rates';
