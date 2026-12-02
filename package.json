@@ -1,6 +1,6 @@
 {
   "name": "mileage-rates",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official mileage allowance rates for 24 countries with their effective dates: IRS, HMRC (45p and 55p), ATO, CRA, the German Kilometerpauschale, the French barème kilométrique and more. Rate lookup by date and a calculator for bands and annual caps. Zero dependencies.",
   "license": "MIT",
   "author": "Asset Track <info@theassettrack.com> (https://theassettrack.com/)",
